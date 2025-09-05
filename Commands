@@ -1,0 +1,7 @@
+Nethuter installation
+
+1. Install Dependencies In Termux `pkg update -y && pkg install wget -y`
+2. Download Script In **HOME** `wget https://raw.githubusercontent.com/rc-chuah/Kali-Nethunter-In-Termux/master/install-nethunter-full-termux`
+3. Give Execution Permission `chmod +x install-nethunter-full-termux`
+4. Run Script `./install-nethunter-full-termux`
+5. Now Just Start Kali Nethunter `nethunter`
